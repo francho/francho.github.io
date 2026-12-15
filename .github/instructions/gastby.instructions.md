@@ -1,6 +1,9 @@
 ---
 description: Load when working on Gatsby runtime, templates, pages, MDX, GraphQL, TypeScript, or CSS Modules.
 applyTo: '{gatsby-*.{js,jsx,ts,tsx},src/**/*.{js,jsx,ts,tsx,mdx,css}}' 
+paths:
+  - 'gatsby-*.{js,jsx,ts,tsx}'
+  - 'src/**/*.{js,jsx,ts,tsx,mdx,css}'
 ---
 # Gatsby + TypeScript + CSS Modules instructions for `francho.github.io`
 
