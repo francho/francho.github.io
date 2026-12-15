@@ -9,4 +9,4 @@ allowBuilds:
   msgpackr-extract: true
   sharp: true
   
-minimunReleaseAge: 1440
+minimumReleaseAge: 1440
