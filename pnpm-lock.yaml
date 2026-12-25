@@ -57,7 +57,7 @@ importers:
         version: 3.1.1(@types/react@19.3.4)(react@19.3.1)
       '@svgr/webpack':
         specifier: ^8.1.0
-        version: 8.1.0(typescript@5.9.3)
+        version: 8.1.0(typescript@7.1.2)
       '@testing-library/jest-dom':
         specifier: ^8.0.0
         version: 8.0.0(@testing-library/dom@10.4.2)
@@ -90,31 +90,31 @@ importers:
         version: 6.0.0
       gatsby:
         specifier: ^5.16.1
-        version: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
+        version: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-plugin-image:
         specifier: ^3.16.0
-        version: 3.16.0(@babel/core@7.29.19)(@types/node@26.6.12)(gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0))(gatsby-source-filesystem@5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 3.16.0(@babel/core@7.29.19)(@types/node@26.6.12)(gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0))(gatsby-source-filesystem@5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       gatsby-plugin-mdx:
         specifier: ^5.16.0
-        version: 5.16.0(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@types/node@26.6.12)(gatsby-source-filesystem@5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 5.16.0(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@types/node@26.6.12)(gatsby-source-filesystem@5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       gatsby-plugin-postcss:
         specifier: ^6.16.0
-        version: 6.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(postcss@8.5.35)(typescript@5.9.3)(webpack@5.113.0(postcss@8.5.35))
+        version: 6.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(postcss@8.5.35)(typescript@7.1.2)(webpack@5.113.0(postcss@8.5.35))
       gatsby-plugin-sharp:
         specifier: ^5.16.0
-        version: 5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)
+        version: 5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)
       gatsby-plugin-sitemap:
         specifier: ^6.16.0
-        version: 6.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 6.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       gatsby-remark-images:
         specifier: ^7.16.0
-        version: 7.16.0(gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))
+        version: 7.16.0(gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))
       gatsby-source-filesystem:
         specifier: ^5.16.0
-        version: 5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))
+        version: 5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))
       gatsby-transformer-sharp:
         specifier: ^5.16.0
-        version: 5.16.0(@types/node@26.6.12)(gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)
+        version: 5.16.0(@types/node@26.6.12)(gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)
       identity-obj-proxy:
         specifier: ^3.0.0
         version: 3.0.0
@@ -140,8 +140,8 @@ importers:
         specifier: ^3.0.1
         version: 3.0.1
       typescript:
-        specifier: ^5.9.3
-        version: 5.9.3
+        specifier: ^7.1.2
+        version: 7.1.2
 
 packages:
 
@@ -164,6 +164,10 @@ packages:
     resolution: {integrity: sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/code-frame@7.29.20':
+    resolution: {integrity: sha512-ftjFDL2cqMzvvK/x59SijatQjZM4E3T3bPdE7SyLerjEKvoVwQ6KZHGNqadPM75GWCIWNf6oH5HhF+0zP1bVIA==}
+    engines: {node: '>=6.9.0'}
+
   '@babel/compat-data@7.29.17':
     resolution: {integrity: sha512-pC/HCNB1loXYCLB9S7FDieWKJiXH8LJTUGFvVAm+7hWUKBjL07EcvVITNH9KlXdS/TTSbChZHZCYx/yag6LbRw==}
     engines: {node: '>=6.9.0'}
@@ -181,6 +185,10 @@ packages:
 
   '@babel/generator@7.29.19':
     resolution: {integrity: sha512-P2hbWVD3zUH/mqEj1AfNmyVcyWsSlTP1UyEIY9rd1fGjtapJR07DHIOvAGvDsgownmx/TUGK47MB1hbl3hIf7g==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/generator@7.29.21':
+    resolution: {integrity: sha512-XTvECOgxeSxxAn7QIbxC9yVz/FfQ1V3OTu/KXvPMT3oueG3BOHToGVlvRRt2FYV+dXiecxQ5Cc+MbcbQ8QKaBw==}
     engines: {node: '>=6.9.0'}
 
   '@babel/helper-annotate-as-pure@7.29.17':
@@ -254,8 +262,16 @@ packages:
     resolution: {integrity: sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/helper-string-parser@7.29.20':
+    resolution: {integrity: sha512-sPRQqeKNPZPktD7DhGmytVyH0Ay2SSAMww5db18ElaHSYjeQAJU6sDteBQSNRK9lJyOMPReVD5AzsFDAE2vhew==}
+    engines: {node: '>=6.9.0'}
+
   '@babel/helper-validator-identifier@7.29.17':
     resolution: {integrity: sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/helper-validator-identifier@7.29.20':
+    resolution: {integrity: sha512-k1kpe/n+l8pQW3pgxjRZQbnesfk1DSQpVV7pQ98VEe0EtK4LD79cFg576z6epzA/5WsKv5Gm866TD2tkH2+kvA==}
     engines: {node: '>=6.9.0'}
 
   '@babel/helper-validator-option@7.29.17':
@@ -276,6 +292,11 @@ packages:
 
   '@babel/parser@7.29.19':
     resolution: {integrity: sha512-zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg==}
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+
+  '@babel/parser@7.29.21':
+    resolution: {integrity: sha512-PBD4t1z/yythmTKxpfqMBzoILri96GfWiGk/oB9N6D9dRdX+8MRgv7SWuS2JKGMgqzPv8OmCRjQndxa0y9km7Q==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -863,6 +884,10 @@ packages:
     resolution: {integrity: sha512-+JezpAGYSxs8/Yd+4fNxF/LkLzqd/YXn6RGpTsU4peX1EhXkUUYJ/A4fgEDh74BRCaznV/1jaN7ovUS+xN/Hbg==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/runtime@7.29.20':
+    resolution: {integrity: sha512-Q7uQeXR2XfuvErVZpkPQR71QDIuQ7jNCDgERD8JWLWyREcNj3MGHnt8DMstJPlCnwx5SwNcDsg7ZB/5GqcW+LQ==}
+    engines: {node: '>=6.9.0'}
+
   '@babel/template@7.29.17':
     resolution: {integrity: sha512-D4nOLKOzIBwn7/Z78h3UPEwzFObmPVTukBJ9+63BijgMVeLj6mQ77FJb6YCZ4QBo6VjAk/yj4QnpKusTcBy6vA==}
     engines: {node: '>=6.9.0'}
@@ -871,8 +896,16 @@ packages:
     resolution: {integrity: sha512-4d9bEGBJqWmJAih7+fkSQQIzcnmzhXhk4Y7s3iBNj+EMBN/IkmX//3wa0HG0hH4vzf0oJfbqg0FWCmVn7rTFAQ==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/traverse@7.29.20':
+    resolution: {integrity: sha512-yJWBUn9KwtMmRXwyAd0fSntKcxke1Mre5zP58Img03DpZnp1Rz/w4OFAn0y/7Jz3EaaonB8ENwe68URV8d8Rhg==}
+    engines: {node: '>=6.9.0'}
+
   '@babel/types@7.29.18':
     resolution: {integrity: sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/types@7.29.20':
+    resolution: {integrity: sha512-Ba/6lOf3owPUZdMZL2e28M8VRCJ9MTC8Kni0sIdTAneihvp+frPRIuVDBMktmpx2Wpk74ZH7OYQ+SZq+KN58Kg==}
     engines: {node: '>=6.9.0'}
 
   '@bcoe/v8-coverage@0.2.3':
@@ -2411,6 +2444,132 @@ packages:
   '@typescript-eslint/visitor-keys@5.62.0':
     resolution: {integrity: sha512-07ny+LHRzQXepkGg6w0mFY41fVUNBrL2Roj/++7V1txKugfjm/Ci/qSND03r2RhlJhJYMcTn9AhhSSqQp0Ysyw==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
+
+  '@typescript/typescript-aix-ppc64@7.1.2':
+    resolution: {integrity: sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [ppc64]
+    os: [aix]
+
+  '@typescript/typescript-android-arm64@7.1.2':
+    resolution: {integrity: sha512-n2PyVOnlJtU4vqVxi2U3DknIcKjuGwGgXBiOjo3UOmF2isK3a14iZGTeNBjUZSGcmaU2t8OBuEXOtq3oPv5Iqw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [android]
+
+  '@typescript/typescript-darwin-arm64@7.1.2':
+    resolution: {integrity: sha512-ROVgh8dtipoZEPF/9iT0KXjmSYYqEvJkE0lZ04hCOXuJM7aaZk/cqorkjTTxTg5flNNmgTkinIMKLso7xsqQAA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@typescript/typescript-darwin-x64@7.1.2':
+    resolution: {integrity: sha512-M6lYqP/RRk/R7qhC1/1w529Ta9j+xPmPC07VVqJffPRDcSeV6gapFu3z6kpjv8pt5D3ukjjonG7OZ+6laa4A9Q==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@typescript/typescript-freebsd-arm64@7.1.2':
+    resolution: {integrity: sha512-HwXqnoIqGZw5Tqkg6rErOfs2LSsvQDJ1+QwoPVVVlS5UI9mUIc0/h+yAO6guvSn4gg9RqfcvxP2kcIIV4CxGGw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [freebsd]
+
+  '@typescript/typescript-freebsd-x64@7.1.2':
+    resolution: {integrity: sha512-rrb0b6dPAgqvLCu6/dz7+urwmnikpWlbo7f75GjZTL1yZzM0KTiDH3o+2uKorWW0U2+EoUHnzDxMKKWOFXB/0A==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@typescript/typescript-linux-arm64@7.1.2':
+    resolution: {integrity: sha512-zq0kYEeJC23DfgGqh8muxOJEAhNxbWpsHpjz1iSex7sO7mX5tGZsLPmIGQO7IkJPQYNLxSQRX4FHpvH094uT1w==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [linux]
+
+  '@typescript/typescript-linux-arm@7.1.2':
+    resolution: {integrity: sha512-FyanH4+/SarhqHEKDgTEObfKxoIWAlyMCwU37gAoZY9S3Fz6IOttqXQzL4QWac2hGZglbLw8RWyNiDcU9gGO0Q==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm]
+    os: [linux]
+
+  '@typescript/typescript-linux-loong64@7.1.2':
+    resolution: {integrity: sha512-0KSGwfqibTsLMvWZ7Y7jqZNeGYLpi8ckcbW9Ucm9/nuyIrbo305TcQcpDw0Cr+Mq5+LNnCLyYBjAsqtOb9q13w==}
+    engines: {node: '>=16.20.0'}
+    cpu: [loong64]
+    os: [linux]
+
+  '@typescript/typescript-linux-mips64el@7.1.2':
+    resolution: {integrity: sha512-XOOBsphHfdsTli6N7YE7NjkEVimdEABnlM1uebgI7nkmPJfJNjWcx9+y90UnKL/vY6w84XriVtClZySTb4VUTQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [mips64el]
+    os: [linux]
+
+  '@typescript/typescript-linux-ppc64@7.1.2':
+    resolution: {integrity: sha512-39qp4v0NxL4XMmTpFks6IMSgsDmJnXKXCF7X/QQav3saRdETDIqd2CVN+z3zr/h9xywlwSt3/d+Wf7lmcn3Yow==}
+    engines: {node: '>=16.20.0'}
+    cpu: [ppc64]
+    os: [linux]
+
+  '@typescript/typescript-linux-riscv64@7.1.2':
+    resolution: {integrity: sha512-DLoZiLLG20x0PijSJ6dNzxrrzyTNRSzxg5tJQitP1kUp7noNuaZgVR2LGBnv0/wZQzvTNJZZ1JY5Accsu5GLXQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@typescript/typescript-linux-s390x@7.1.2':
+    resolution: {integrity: sha512-QM2qw0r6ipAknjGP+MAudLz8A6AWOy+Omy0MI7sFGRfP4XqcHOStZLS4IQa24wyfB6IilEo0jBnEcBpmIcRwyQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [s390x]
+    os: [linux]
+
+  '@typescript/typescript-linux-x64@7.1.2':
+    resolution: {integrity: sha512-LSv/JtN5OWFCbptROBUlqgGaYF1f7oF8jDCvrZiGIUQJZZEfCWI6QPVzV3L/o8at0PavPSzrjVhfUPdpJvg0cg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [linux]
+
+  '@typescript/typescript-netbsd-arm64@7.1.2':
+    resolution: {integrity: sha512-SIdelBM3Ez7gnKRKX7E+G3amRZxOfFOXNBG1+ctQ2o1WwXu1xv9vFUJZMNtEphmAA+X/kn1qMICra3Ere6xnBw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [netbsd]
+
+  '@typescript/typescript-netbsd-x64@7.1.2':
+    resolution: {integrity: sha512-2ARc0RcV2C4ZMk5IGY2F7CwxQG109haDqKhW/ipjcqwcpirBA6Hsco80Fd1BEmEsEZZxRCNRsOTYDmry4hmvjg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [netbsd]
+
+  '@typescript/typescript-openbsd-arm64@7.1.2':
+    resolution: {integrity: sha512-7jGJg4ONS55EDZ1XM9NjAh8KMzs12d8Z5D9fNmXZCENUV9w9DsbTi6+tuJkZz+duv/2qwG4DN/uAjl/Hjld/mw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [openbsd]
+
+  '@typescript/typescript-openbsd-x64@7.1.2':
+    resolution: {integrity: sha512-9eVxgWWbFYKitj1QdWooGuGtkRi9/G0voRkavzDSofnCeKk66fGTRnpl77JoeQvrQURQu2NdbE6W+1giO6Mpnw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [openbsd]
+
+  '@typescript/typescript-sunos-x64@7.1.2':
+    resolution: {integrity: sha512-o38jupUDH8Q+JE1i8CKZU4Qo54LTmpwXec0zajQ9L/hxSR/C/9NRYWa1oTM5KOBIAiPKThx5zCWNs0UNEfIeLg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [sunos]
+
+  '@typescript/typescript-win32-arm64@7.1.2':
+    resolution: {integrity: sha512-rX04yghyJ/j+MHeTZ4tF+UEGxJd5ou3vN8/MhEP1HyiGwxDx+di6AWv7jfQppBW5L31d9eIraIgkI64SDwYiFA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@typescript/typescript-win32-x64@7.1.2':
+    resolution: {integrity: sha512-SNVdGaIOq1Ju3DwgbFp6ZgO3mLjR2Glav8VZkTVcfl3yrVVnU5XXKHLHzSNuuQzh/eB72A/+ekqeJ3vr8ofvgQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [win32]
 
   '@ungap/structured-clone@1.4.0':
     resolution: {integrity: sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ==}
@@ -7683,9 +7842,9 @@ packages:
   typedarray-to-buffer@3.1.5:
     resolution: {integrity: sha512-zdu8XMNEDepKKR+XYOXAVPtWui0ly0NtohUscw+UmaHiAWT8hrV1rr//H6V+0DvJ3OQ19S979M0laLfX8rm82Q==}
 
-  typescript@5.9.3:
-    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
-    engines: {node: '>=14.17'}
+  typescript@7.1.2:
+    resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
+    engines: {node: '>=16.20.0'}
     hasBin: true
 
   ua-parser-js@1.0.42:
@@ -8184,6 +8343,12 @@ snapshots:
       js-tokens: 4.0.0
       picocolors: 1.1.1
 
+  '@babel/code-frame@7.29.20':
+    dependencies:
+      '@babel/helper-validator-identifier': 7.29.20
+      js-tokens: 4.0.0
+      picocolors: 1.1.1
+
   '@babel/compat-data@7.29.17': {}
 
   '@babel/core@7.29.19':
@@ -8218,6 +8383,14 @@ snapshots:
     dependencies:
       '@babel/parser': 7.29.19
       '@babel/types': 7.29.18
+      '@jridgewell/gen-mapping': 0.3.13
+      '@jridgewell/trace-mapping': 0.3.31
+      jsesc: 3.1.0
+
+  '@babel/generator@7.29.21':
+    dependencies:
+      '@babel/parser': 7.29.21
+      '@babel/types': 7.29.20
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
       jsesc: 3.1.0
@@ -8324,7 +8497,11 @@ snapshots:
 
   '@babel/helper-string-parser@7.29.17': {}
 
+  '@babel/helper-string-parser@7.29.20': {}
+
   '@babel/helper-validator-identifier@7.29.17': {}
+
+  '@babel/helper-validator-identifier@7.29.20': {}
 
   '@babel/helper-validator-option@7.29.17': {}
 
@@ -8351,6 +8528,10 @@ snapshots:
   '@babel/parser@7.29.19':
     dependencies:
       '@babel/types': 7.29.18
+
+  '@babel/parser@7.29.21':
+    dependencies:
+      '@babel/types': 7.29.20
 
   '@babel/plugin-bugfix-firefox-class-in-computed-class-key@7.29.17(@babel/core@7.29.19)':
     dependencies:
@@ -9061,6 +9242,8 @@ snapshots:
 
   '@babel/runtime@7.29.19': {}
 
+  '@babel/runtime@7.29.20': {}
+
   '@babel/template@7.29.17':
     dependencies:
       '@babel/code-frame': 7.29.17
@@ -9079,10 +9262,27 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@babel/traverse@7.29.20':
+    dependencies:
+      '@babel/code-frame': 7.29.20
+      '@babel/generator': 7.29.21
+      '@babel/helper-globals': 7.29.17
+      '@babel/parser': 7.29.21
+      '@babel/template': 7.29.17
+      '@babel/types': 7.29.20
+      debug: 4.4.3
+    transitivePeerDependencies:
+      - supports-color
+
   '@babel/types@7.29.18':
     dependencies:
       '@babel/helper-string-parser': 7.29.17
       '@babel/helper-validator-identifier': 7.29.17
+
+  '@babel/types@7.29.20':
+    dependencies:
+      '@babel/helper-string-parser': 7.29.20
+      '@babel/helper-validator-identifier': 7.29.20
 
   '@bcoe/v8-coverage@0.2.3': {}
 
@@ -10469,12 +10669,12 @@ snapshots:
       '@svgr/babel-plugin-transform-react-native-svg': 8.1.0(@babel/core@7.29.19)
       '@svgr/babel-plugin-transform-svg-component': 8.0.0(@babel/core@7.29.19)
 
-  '@svgr/core@8.1.0(typescript@5.9.3)':
+  '@svgr/core@8.1.0(typescript@7.1.2)':
     dependencies:
       '@babel/core': 7.29.19
       '@svgr/babel-preset': 8.1.0(@babel/core@7.29.19)
       camelcase: 6.3.0
-      cosmiconfig: 8.3.6(typescript@5.9.3)
+      cosmiconfig: 8.3.6(typescript@7.1.2)
       snake-case: 3.0.4
     transitivePeerDependencies:
       - supports-color
@@ -10485,35 +10685,35 @@ snapshots:
       '@babel/types': 7.29.18
       entities: 4.5.0
 
-  '@svgr/plugin-jsx@8.1.0(@svgr/core@8.1.0(typescript@5.9.3))':
+  '@svgr/plugin-jsx@8.1.0(@svgr/core@8.1.0(typescript@7.1.2))':
     dependencies:
       '@babel/core': 7.29.19
       '@svgr/babel-preset': 8.1.0(@babel/core@7.29.19)
-      '@svgr/core': 8.1.0(typescript@5.9.3)
+      '@svgr/core': 8.1.0(typescript@7.1.2)
       '@svgr/hast-util-to-babel-ast': 8.0.0
       svg-parser: 2.1.0
     transitivePeerDependencies:
       - supports-color
 
-  '@svgr/plugin-svgo@8.1.0(@svgr/core@8.1.0(typescript@5.9.3))(typescript@5.9.3)':
+  '@svgr/plugin-svgo@8.1.0(@svgr/core@8.1.0(typescript@7.1.2))(typescript@7.1.2)':
     dependencies:
-      '@svgr/core': 8.1.0(typescript@5.9.3)
-      cosmiconfig: 8.3.6(typescript@5.9.3)
+      '@svgr/core': 8.1.0(typescript@7.1.2)
+      cosmiconfig: 8.3.6(typescript@7.1.2)
       deepmerge: 4.3.1
       svgo: 3.3.5
     transitivePeerDependencies:
       - typescript
 
-  '@svgr/webpack@8.1.0(typescript@5.9.3)':
+  '@svgr/webpack@8.1.0(typescript@7.1.2)':
     dependencies:
       '@babel/core': 7.29.19
       '@babel/plugin-transform-react-constant-elements': 7.29.17(@babel/core@7.29.19)
       '@babel/preset-env': 7.29.17(@babel/core@7.29.19)
       '@babel/preset-react': 7.29.17(@babel/core@7.29.19)
       '@babel/preset-typescript': 7.29.17(@babel/core@7.29.19)
-      '@svgr/core': 8.1.0(typescript@5.9.3)
-      '@svgr/plugin-jsx': 8.1.0(@svgr/core@8.1.0(typescript@5.9.3))
-      '@svgr/plugin-svgo': 8.1.0(@svgr/core@8.1.0(typescript@5.9.3))(typescript@5.9.3)
+      '@svgr/core': 8.1.0(typescript@7.1.2)
+      '@svgr/plugin-jsx': 8.1.0(@svgr/core@8.1.0(typescript@7.1.2))
+      '@svgr/plugin-svgo': 8.1.0(@svgr/core@8.1.0(typescript@7.1.2))(typescript@7.1.2)
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -10591,8 +10791,8 @@ snapshots:
 
   '@testing-library/dom@10.4.2':
     dependencies:
-      '@babel/code-frame': 7.29.17
-      '@babel/runtime': 7.29.19
+      '@babel/code-frame': 7.29.20
+      '@babel/runtime': 7.29.20
       '@types/aria-query': 5.0.4
       aria-query: 5.3.0
       dom-accessibility-api: 0.5.16
@@ -10791,34 +10991,34 @@ snapshots:
 
   '@types/yoga-layout@1.9.2': {}
 
-  '@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(eslint@7.32.0)(typescript@5.9.3)':
+  '@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(eslint@7.32.0)(typescript@7.1.2)':
     dependencies:
       '@eslint-community/regexpp': 4.12.4
-      '@typescript-eslint/parser': 5.62.0(eslint@7.32.0)(typescript@5.9.3)
+      '@typescript-eslint/parser': 5.62.0(eslint@7.32.0)(typescript@7.1.2)
       '@typescript-eslint/scope-manager': 5.62.0
-      '@typescript-eslint/type-utils': 5.62.0(eslint@7.32.0)(typescript@5.9.3)
-      '@typescript-eslint/utils': 5.62.0(eslint@7.32.0)(typescript@5.9.3)
+      '@typescript-eslint/type-utils': 5.62.0(eslint@7.32.0)(typescript@7.1.2)
+      '@typescript-eslint/utils': 5.62.0(eslint@7.32.0)(typescript@7.1.2)
       debug: 4.4.3
       eslint: 7.32.0
       graphemer: 1.4.0
       ignore: 5.3.2
       natural-compare-lite: 1.4.1
       semver: 7.8.6
-      tsutils: 3.21.0(typescript@5.9.3)
+      tsutils: 3.21.0(typescript@7.1.2)
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3)':
+  '@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2)':
     dependencies:
       '@typescript-eslint/scope-manager': 5.62.0
       '@typescript-eslint/types': 5.62.0
-      '@typescript-eslint/typescript-estree': 5.62.0(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 5.62.0(typescript@7.1.2)
       debug: 4.4.3
       eslint: 7.32.0
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
 
@@ -10827,21 +11027,21 @@ snapshots:
       '@typescript-eslint/types': 5.62.0
       '@typescript-eslint/visitor-keys': 5.62.0
 
-  '@typescript-eslint/type-utils@5.62.0(eslint@7.32.0)(typescript@5.9.3)':
+  '@typescript-eslint/type-utils@5.62.0(eslint@7.32.0)(typescript@7.1.2)':
     dependencies:
-      '@typescript-eslint/typescript-estree': 5.62.0(typescript@5.9.3)
-      '@typescript-eslint/utils': 5.62.0(eslint@7.32.0)(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 5.62.0(typescript@7.1.2)
+      '@typescript-eslint/utils': 5.62.0(eslint@7.32.0)(typescript@7.1.2)
       debug: 4.4.3
       eslint: 7.32.0
-      tsutils: 3.21.0(typescript@5.9.3)
+      tsutils: 3.21.0(typescript@7.1.2)
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
 
   '@typescript-eslint/types@5.62.0': {}
 
-  '@typescript-eslint/typescript-estree@5.62.0(typescript@5.9.3)':
+  '@typescript-eslint/typescript-estree@5.62.0(typescript@7.1.2)':
     dependencies:
       '@typescript-eslint/types': 5.62.0
       '@typescript-eslint/visitor-keys': 5.62.0
@@ -10849,20 +11049,20 @@ snapshots:
       globby: 11.1.0
       is-glob: 4.0.3
       semver: 7.8.6
-      tsutils: 3.21.0(typescript@5.9.3)
+      tsutils: 3.21.0(typescript@7.1.2)
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@5.62.0(eslint@7.32.0)(typescript@5.9.3)':
+  '@typescript-eslint/utils@5.62.0(eslint@7.32.0)(typescript@7.1.2)':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@7.32.0)
       '@types/json-schema': 7.0.15
       '@types/semver': 7.8.0
       '@typescript-eslint/scope-manager': 5.62.0
       '@typescript-eslint/types': 5.62.0
-      '@typescript-eslint/typescript-estree': 5.62.0(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 5.62.0(typescript@7.1.2)
       eslint: 7.32.0
       eslint-scope: 5.1.1
       semver: 7.8.6
@@ -10874,6 +11074,69 @@ snapshots:
     dependencies:
       '@typescript-eslint/types': 5.62.0
       eslint-visitor-keys: 3.4.3
+
+  '@typescript/typescript-aix-ppc64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-android-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-darwin-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-darwin-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-freebsd-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-freebsd-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-arm@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-loong64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-mips64el@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-ppc64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-riscv64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-s390x@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-netbsd-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-netbsd-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-openbsd-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-openbsd-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-sunos-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-win32-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-win32-x64@7.1.2':
+    optional: true
 
   '@ungap/structured-clone@1.4.0': {}
 
@@ -11291,10 +11554,10 @@ snapshots:
 
   babel-eslint@10.1.0(eslint@7.32.0):
     dependencies:
-      '@babel/code-frame': 7.29.17
-      '@babel/parser': 7.29.19
-      '@babel/traverse': 7.29.18
-      '@babel/types': 7.29.18
+      '@babel/code-frame': 7.29.20
+      '@babel/parser': 7.29.21
+      '@babel/traverse': 7.29.20
+      '@babel/types': 7.29.20
       eslint: 7.32.0
       eslint-visitor-keys: 1.3.0
       resolve: 1.22.14
@@ -11383,12 +11646,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  babel-plugin-remove-graphql-queries@5.16.0(@babel/core@7.29.19)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)):
+  babel-plugin-remove-graphql-queries@5.16.0(@babel/core@7.29.19)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)):
     dependencies:
       '@babel/core': 7.29.19
       '@babel/runtime': 7.29.19
       '@babel/types': 7.29.18
-      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
+      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-core-utils: 4.16.0
     transitivePeerDependencies:
       - supports-color
@@ -11981,14 +12244,14 @@ snapshots:
       path-type: 4.0.0
       yaml: 1.10.3
 
-  cosmiconfig@8.3.6(typescript@5.9.3):
+  cosmiconfig@8.3.6(typescript@7.1.2):
     dependencies:
       import-fresh: 3.3.1
       js-yaml: 4.3.3
       parse-json: 5.2.0
       path-type: 4.0.0
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 7.1.2
 
   create-gatsby@3.16.0:
     dependencies:
@@ -12607,20 +12870,20 @@ snapshots:
     optionalDependencies:
       source-map: 0.6.1
 
-  eslint-config-react-app@6.0.0(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(eslint@7.32.0)(typescript@5.9.3))(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(babel-eslint@10.1.0(eslint@7.32.0))(eslint-plugin-flowtype@5.10.0(eslint@7.32.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(eslint@7.32.0))(eslint-plugin-jsx-a11y@6.10.2(eslint@7.32.0))(eslint-plugin-react-hooks@4.6.2(eslint@7.32.0))(eslint-plugin-react@7.37.5(eslint@7.32.0))(eslint@7.32.0)(typescript@5.9.3):
+  eslint-config-react-app@6.0.0(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(eslint@7.32.0)(typescript@7.1.2))(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(babel-eslint@10.1.0(eslint@7.32.0))(eslint-plugin-flowtype@5.10.0(eslint@7.32.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(eslint@7.32.0))(eslint-plugin-jsx-a11y@6.10.2(eslint@7.32.0))(eslint-plugin-react-hooks@4.6.2(eslint@7.32.0))(eslint-plugin-react@7.37.5(eslint@7.32.0))(eslint@7.32.0)(typescript@7.1.2):
     dependencies:
-      '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(eslint@7.32.0)(typescript@5.9.3)
-      '@typescript-eslint/parser': 5.62.0(eslint@7.32.0)(typescript@5.9.3)
+      '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(eslint@7.32.0)(typescript@7.1.2)
+      '@typescript-eslint/parser': 5.62.0(eslint@7.32.0)(typescript@7.1.2)
       babel-eslint: 10.1.0(eslint@7.32.0)
       confusing-browser-globals: 1.0.11
       eslint: 7.32.0
       eslint-plugin-flowtype: 5.10.0(eslint@7.32.0)
-      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(eslint@7.32.0)
+      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(eslint@7.32.0)
       eslint-plugin-jsx-a11y: 6.10.2(eslint@7.32.0)
       eslint-plugin-react: 7.37.5(eslint@7.32.0)
       eslint-plugin-react-hooks: 4.6.2(eslint@7.32.0)
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 7.1.2
 
   eslint-import-resolver-node@0.3.10:
     dependencies:
@@ -12630,11 +12893,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-module-utils@2.14.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(eslint-import-resolver-node@0.3.10)(eslint@7.32.0):
+  eslint-module-utils@2.14.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(eslint-import-resolver-node@0.3.10)(eslint@7.32.0):
     dependencies:
       debug: 3.2.7
     optionalDependencies:
-      '@typescript-eslint/parser': 5.62.0(eslint@7.32.0)(typescript@5.9.3)
+      '@typescript-eslint/parser': 5.62.0(eslint@7.32.0)(typescript@7.1.2)
       eslint: 7.32.0
       eslint-import-resolver-node: 0.3.10
     transitivePeerDependencies:
@@ -12646,7 +12909,7 @@ snapshots:
       lodash: 4.18.1
       string-natural-compare: 3.0.1
 
-  eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(eslint@7.32.0):
+  eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(eslint@7.32.0):
     dependencies:
       '@rtsao/scc': 1.1.0
       array-includes: 3.2.1
@@ -12657,7 +12920,7 @@ snapshots:
       doctrine: 2.1.0
       eslint: 7.32.0
       eslint-import-resolver-node: 0.3.10
-      eslint-module-utils: 2.14.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(eslint-import-resolver-node@0.3.10)(eslint@7.32.0)
+      eslint-module-utils: 2.14.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(eslint-import-resolver-node@0.3.10)(eslint@7.32.0)
       hasown: 2.0.4
       is-core-module: 2.18.0
       is-glob: 4.0.3
@@ -12669,7 +12932,7 @@ snapshots:
       string.prototype.trimend: 1.0.10
       tsconfig-paths: 3.15.0
     optionalDependencies:
-      '@typescript-eslint/parser': 5.62.0(eslint@7.32.0)(typescript@5.9.3)
+      '@typescript-eslint/parser': 5.62.0(eslint@7.32.0)(typescript@7.1.2)
     transitivePeerDependencies:
       - eslint-import-resolver-typescript
       - eslint-import-resolver-webpack
@@ -13091,7 +13354,7 @@ snapshots:
     dependencies:
       is-callable: 1.2.7
 
-  fork-ts-checker-webpack-plugin@6.5.3(eslint@7.32.0)(typescript@5.9.3)(webpack@5.113.0(postcss@8.5.35)):
+  fork-ts-checker-webpack-plugin@6.5.3(eslint@7.32.0)(typescript@7.1.2)(webpack@5.113.0(postcss@8.5.35)):
     dependencies:
       '@babel/code-frame': 7.29.17
       '@types/json-schema': 7.0.15
@@ -13106,7 +13369,7 @@ snapshots:
       schema-utils: 2.7.0
       semver: 7.8.6
       tapable: 1.1.3
-      typescript: 5.9.3
+      typescript: 7.1.2
       webpack: 5.113.0(postcss@8.5.35)
     optionalDependencies:
       eslint: 7.32.0
@@ -13286,7 +13549,7 @@ snapshots:
       - napi-wasm
       - supports-color
 
-  gatsby-plugin-image@3.16.0(@babel/core@7.29.19)(@types/node@26.6.12)(gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0))(gatsby-source-filesystem@5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  gatsby-plugin-image@3.16.0(@babel/core@7.29.19)(@types/node@26.6.12)(gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0))(gatsby-source-filesystem@5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@babel/code-frame': 7.29.17
       '@babel/core': 7.29.19
@@ -13294,27 +13557,27 @@ snapshots:
       '@babel/runtime': 7.29.19
       '@babel/traverse': 7.29.18
       babel-jsx-utils: 1.1.0
-      babel-plugin-remove-graphql-queries: 5.16.0(@babel/core@7.29.19)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))
+      babel-plugin-remove-graphql-queries: 5.16.0(@babel/core@7.29.19)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))
       camelcase: 6.3.0
       chokidar: 3.6.0
       common-tags: 1.8.2
       fs-extra: 11.4.1
-      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
+      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-core-utils: 4.16.0
-      gatsby-plugin-utils: 4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)
+      gatsby-plugin-utils: 4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)
       objectFitPolyfill: 2.3.5
       prop-types: 15.8.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
-      gatsby-plugin-sharp: 5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)
-      gatsby-source-filesystem: 5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))
+      gatsby-plugin-sharp: 5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)
+      gatsby-source-filesystem: 5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))
     transitivePeerDependencies:
       - '@types/node'
       - graphql
       - supports-color
 
-  gatsby-plugin-mdx@5.16.0(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@types/node@26.6.12)(gatsby-source-filesystem@5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  gatsby-plugin-mdx@5.16.0(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@types/node@26.6.12)(gatsby-source-filesystem@5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@mdx-js/mdx': 2.3.0
       '@mdx-js/react': 3.1.1(@types/react@19.3.4)(react@19.3.1)
@@ -13324,10 +13587,10 @@ snapshots:
       deepmerge: 4.3.1
       estree-util-build-jsx: 2.2.2
       fs-extra: 11.4.1
-      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
+      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-core-utils: 4.16.0
-      gatsby-plugin-utils: 4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)
-      gatsby-source-filesystem: 5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))
+      gatsby-plugin-utils: 4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)
+      gatsby-source-filesystem: 5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))
       gray-matter: 4.0.3
       mdast-util-mdx: 2.0.1
       mdast-util-to-hast: 10.2.0
@@ -13345,7 +13608,7 @@ snapshots:
       - graphql
       - supports-color
 
-  gatsby-plugin-page-creator@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0):
+  gatsby-plugin-page-creator@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0):
     dependencies:
       '@babel/runtime': 7.29.19
       '@babel/traverse': 7.29.18
@@ -13353,10 +13616,10 @@ snapshots:
       chokidar: 3.6.0
       fs-exists-cached: 1.0.0
       fs-extra: 11.4.1
-      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
+      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-core-utils: 4.16.0
       gatsby-page-utils: 3.16.0
-      gatsby-plugin-utils: 4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)
+      gatsby-plugin-utils: 4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)
       globby: 11.1.0
       lodash: 4.18.1
     transitivePeerDependencies:
@@ -13364,17 +13627,17 @@ snapshots:
       - graphql
       - supports-color
 
-  gatsby-plugin-postcss@6.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(postcss@8.5.35)(typescript@5.9.3)(webpack@5.113.0(postcss@8.5.35)):
+  gatsby-plugin-postcss@6.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(postcss@8.5.35)(typescript@7.1.2)(webpack@5.113.0(postcss@8.5.35)):
     dependencies:
       '@babel/runtime': 7.29.19
-      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
+      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
       postcss: 8.5.35
-      postcss-loader: 7.3.4(postcss@8.5.35)(typescript@5.9.3)(webpack@5.113.0(postcss@8.5.35))
+      postcss-loader: 7.3.4(postcss@8.5.35)(typescript@7.1.2)(webpack@5.113.0(postcss@8.5.35))
     transitivePeerDependencies:
       - typescript
       - webpack
 
-  gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0):
+  gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0):
     dependencies:
       '@babel/runtime': 7.29.19
       async: 3.2.6
@@ -13382,9 +13645,9 @@ snapshots:
       debug: 4.4.3
       filenamify: 4.3.0
       fs-extra: 11.4.1
-      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
+      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-core-utils: 4.16.0
-      gatsby-plugin-utils: 4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)
+      gatsby-plugin-utils: 4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)
       lodash: 4.18.1
       probe-image-size: 7.5.0
       semver: 7.8.6
@@ -13394,17 +13657,17 @@ snapshots:
       - graphql
       - supports-color
 
-  gatsby-plugin-sitemap@6.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  gatsby-plugin-sitemap@6.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@babel/runtime': 7.29.19
       common-tags: 1.8.2
-      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
+      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
       minimatch: 3.1.5
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       sitemap: 7.1.3
 
-  gatsby-plugin-typescript@5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)):
+  gatsby-plugin-typescript@5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)):
     dependencies:
       '@babel/core': 7.29.19
       '@babel/plugin-proposal-nullish-coalescing-operator': 7.18.6(@babel/core@7.29.19)
@@ -13412,17 +13675,17 @@ snapshots:
       '@babel/plugin-proposal-optional-chaining': 7.21.0(@babel/core@7.29.19)
       '@babel/preset-typescript': 7.29.17(@babel/core@7.29.19)
       '@babel/runtime': 7.29.19
-      babel-plugin-remove-graphql-queries: 5.16.0(@babel/core@7.29.19)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))
-      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
+      babel-plugin-remove-graphql-queries: 5.16.0(@babel/core@7.29.19)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))
+      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
     transitivePeerDependencies:
       - supports-color
 
-  gatsby-plugin-utils@4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0):
+  gatsby-plugin-utils@4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0):
     dependencies:
       '@babel/runtime': 7.29.19
       fastq: 1.20.5
       fs-extra: 11.4.1
-      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
+      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-core-utils: 4.16.0
       gatsby-sharp: 1.16.0(@types/node@26.6.12)
       graphql: 16.15.0
@@ -13442,14 +13705,14 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  gatsby-remark-images@7.16.0(gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)):
+  gatsby-remark-images@7.16.0(gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)):
     dependencies:
       '@babel/runtime': 7.29.19
       chalk: 4.1.2
       cheerio: 1.0.0-rc.12
-      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
+      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-core-utils: 4.16.0
-      gatsby-plugin-sharp: 5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)
+      gatsby-plugin-sharp: 5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)
       is-relative-url: 3.0.0
       lodash: 4.18.1
       mdast-util-definitions: 4.0.0
@@ -13471,13 +13734,13 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  gatsby-source-filesystem@5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)):
+  gatsby-source-filesystem@5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)):
     dependencies:
       '@babel/runtime': 7.29.19
       chokidar: 3.6.0
       file-type: 21.3.4
       fs-extra: 11.4.1
-      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
+      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
       gatsby-core-utils: 4.16.0
       mime: 3.0.0
       pretty-bytes: 5.6.0
@@ -13486,15 +13749,15 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  gatsby-transformer-sharp@5.16.0(@types/node@26.6.12)(gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0):
+  gatsby-transformer-sharp@5.16.0(@types/node@26.6.12)(gatsby-plugin-sharp@5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0))(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0):
     dependencies:
       '@babel/runtime': 7.29.19
       bluebird: 3.7.2
       common-tags: 1.8.2
       fs-extra: 11.4.1
-      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3)
-      gatsby-plugin-sharp: 5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)
-      gatsby-plugin-utils: 4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)
+      gatsby: 5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2)
+      gatsby-plugin-sharp: 5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)
+      gatsby-plugin-utils: 4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)
       probe-image-size: 7.5.0
       semver: 7.8.6
       sharp: 0.35.6(@types/node@26.6.12)
@@ -13512,7 +13775,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3):
+  gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2):
     dependencies:
       '@babel/code-frame': 7.29.17
       '@babel/core': 7.29.19
@@ -13540,8 +13803,8 @@ snapshots:
       '@pmmmwh/react-refresh-webpack-plugin': 0.5.17(react-refresh@0.14.2)(type-fest@0.21.3)(webpack@5.113.0(postcss@8.5.35))
       '@sigmacomputing/babel-plugin-lodash': 3.3.5
       '@types/http-proxy': 1.17.17
-      '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(eslint@7.32.0)(typescript@5.9.3)
-      '@typescript-eslint/parser': 5.62.0(eslint@7.32.0)(typescript@5.9.3)
+      '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(eslint@7.32.0)(typescript@7.1.2)
+      '@typescript-eslint/parser': 5.62.0(eslint@7.32.0)(typescript@7.1.2)
       '@vercel/webpack-asset-relocator-loader': 1.7.3
       acorn-loose: 8.5.2
       acorn-walk: 8.3.5
@@ -13553,7 +13816,7 @@ snapshots:
       babel-loader: 8.4.1(@babel/core@7.29.19)(webpack@5.113.0(postcss@8.5.35))
       babel-plugin-add-module-exports: 1.0.4
       babel-plugin-dynamic-import-node: 2.3.3
-      babel-plugin-remove-graphql-queries: 5.16.0(@babel/core@7.29.19)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))
+      babel-plugin-remove-graphql-queries: 5.16.0(@babel/core@7.29.19)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))
       babel-preset-gatsby: 3.16.0(@babel/core@7.29.19)(core-js@3.51.0)
       better-opn: 2.1.1
       bluebird: 3.7.2
@@ -13578,9 +13841,9 @@ snapshots:
       enhanced-resolve: 5.27.2
       error-stack-parser: 2.1.4
       eslint: 7.32.0
-      eslint-config-react-app: 6.0.0(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(eslint@7.32.0)(typescript@5.9.3))(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(babel-eslint@10.1.0(eslint@7.32.0))(eslint-plugin-flowtype@5.10.0(eslint@7.32.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(eslint@7.32.0))(eslint-plugin-jsx-a11y@6.10.2(eslint@7.32.0))(eslint-plugin-react-hooks@4.6.2(eslint@7.32.0))(eslint-plugin-react@7.37.5(eslint@7.32.0))(eslint@7.32.0)(typescript@5.9.3)
+      eslint-config-react-app: 6.0.0(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(eslint@7.32.0)(typescript@7.1.2))(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(babel-eslint@10.1.0(eslint@7.32.0))(eslint-plugin-flowtype@5.10.0(eslint@7.32.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(eslint@7.32.0))(eslint-plugin-jsx-a11y@6.10.2(eslint@7.32.0))(eslint-plugin-react-hooks@4.6.2(eslint@7.32.0))(eslint-plugin-react@7.37.5(eslint@7.32.0))(eslint@7.32.0)(typescript@7.1.2)
       eslint-plugin-flowtype: 5.10.0(eslint@7.32.0)
-      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.9.3))(eslint@7.32.0)
+      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@7.1.2))(eslint@7.32.0)
       eslint-plugin-jsx-a11y: 6.10.2(eslint@7.32.0)
       eslint-plugin-react: 7.37.5(eslint@7.32.0)
       eslint-plugin-react-hooks: 4.6.2(eslint@7.32.0)
@@ -13602,9 +13865,9 @@ snapshots:
       gatsby-link: 5.16.0(@gatsbyjs/reach-router@2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       gatsby-page-utils: 3.16.0
       gatsby-parcel-config: 1.16.0(@parcel/core@2.16.4(@swc/helpers@0.5.24))
-      gatsby-plugin-page-creator: 5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)
-      gatsby-plugin-typescript: 5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))
-      gatsby-plugin-utils: 4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@5.9.3))(graphql@16.15.0)
+      gatsby-plugin-page-creator: 5.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)
+      gatsby-plugin-typescript: 5.16.0(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))
+      gatsby-plugin-utils: 4.16.0(@types/node@26.6.12)(gatsby@5.16.1(@swc/helpers@0.5.24)(@types/node@26.6.12)(babel-eslint@10.1.0(eslint@7.32.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@7.1.2))(graphql@16.15.0)
       gatsby-react-router-scroll: 6.16.0(@gatsbyjs/reach-router@2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       gatsby-script: 2.16.0(@gatsbyjs/reach-router@2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       gatsby-worker: 2.16.0
@@ -13651,7 +13914,7 @@ snapshots:
       query-string: 6.14.1(patch_hash=bfcb0bfa7a0ee3d431bd41af72e4e1114a358f87ddb1ac3398bbe20f2f62afac)
       raw-loader: 4.0.2(webpack@5.113.0(postcss@8.5.35))
       react: 19.3.1
-      react-dev-utils: 12.0.1(eslint@7.32.0)(typescript@5.9.3)(webpack@5.113.0(postcss@8.5.35))
+      react-dev-utils: 12.0.1(eslint@7.32.0)(typescript@7.1.2)(webpack@5.113.0(postcss@8.5.35))
       react-dom: 19.3.1(react@19.3.1)
       react-refresh: 0.14.2
       react-server-dom-webpack: 0.0.0-experimental-c8b778b7f-20220825(react@19.3.1)(webpack@5.113.0(postcss@8.5.35))
@@ -16355,9 +16618,9 @@ snapshots:
       semver: 7.8.6
       webpack: 5.113.0(postcss@8.5.35)
 
-  postcss-loader@7.3.4(postcss@8.5.35)(typescript@5.9.3)(webpack@5.113.0(postcss@8.5.35)):
+  postcss-loader@7.3.4(postcss@8.5.35)(typescript@7.1.2)(webpack@5.113.0(postcss@8.5.35)):
     dependencies:
-      cosmiconfig: 8.3.6(typescript@5.9.3)
+      cosmiconfig: 8.3.6(typescript@7.1.2)
       jiti: 1.21.7
       postcss: 8.5.35
       semver: 7.8.6
@@ -16679,7 +16942,7 @@ snapshots:
       minimist: 1.2.8
       strip-json-comments: 2.0.1
 
-  react-dev-utils@12.0.1(eslint@7.32.0)(typescript@5.9.3)(webpack@5.113.0(postcss@8.5.35)):
+  react-dev-utils@12.0.1(eslint@7.32.0)(typescript@7.1.2)(webpack@5.113.0(postcss@8.5.35)):
     dependencies:
       '@babel/code-frame': 7.29.17
       address: 1.2.2
@@ -16690,7 +16953,7 @@ snapshots:
       escape-string-regexp: 4.0.0
       filesize: 8.0.7
       find-up: 5.0.0
-      fork-ts-checker-webpack-plugin: 6.5.3(eslint@7.32.0)(typescript@5.9.3)(webpack@5.113.0(postcss@8.5.35))
+      fork-ts-checker-webpack-plugin: 6.5.3(eslint@7.32.0)(typescript@7.1.2)(webpack@5.113.0(postcss@8.5.35))
       global-modules: 2.0.0
       globby: 11.1.0
       gzip-size: 6.0.0
@@ -16707,7 +16970,7 @@ snapshots:
       text-table: 0.2.0
       webpack: 5.113.0(postcss@8.5.35)
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - eslint
       - supports-color
@@ -17640,10 +17903,10 @@ snapshots:
 
   tslib@2.9.1: {}
 
-  tsutils@3.21.0(typescript@5.9.3):
+  tsutils@3.21.0(typescript@7.1.2):
     dependencies:
       tslib: 1.14.1
-      typescript: 5.9.3
+      typescript: 7.1.2
 
   type-check@0.4.0:
     dependencies:
@@ -17714,7 +17977,29 @@ snapshots:
     dependencies:
       is-typedarray: 1.0.0
 
-  typescript@5.9.3: {}
+  typescript@7.1.2:
+    optionalDependencies:
+      '@typescript/typescript-aix-ppc64': 7.1.2
+      '@typescript/typescript-android-arm64': 7.1.2
+      '@typescript/typescript-darwin-arm64': 7.1.2
+      '@typescript/typescript-darwin-x64': 7.1.2
+      '@typescript/typescript-freebsd-arm64': 7.1.2
+      '@typescript/typescript-freebsd-x64': 7.1.2
+      '@typescript/typescript-linux-arm': 7.1.2
+      '@typescript/typescript-linux-arm64': 7.1.2
+      '@typescript/typescript-linux-loong64': 7.1.2
+      '@typescript/typescript-linux-mips64el': 7.1.2
+      '@typescript/typescript-linux-ppc64': 7.1.2
+      '@typescript/typescript-linux-riscv64': 7.1.2
+      '@typescript/typescript-linux-s390x': 7.1.2
+      '@typescript/typescript-linux-x64': 7.1.2
+      '@typescript/typescript-netbsd-arm64': 7.1.2
+      '@typescript/typescript-netbsd-x64': 7.1.2
+      '@typescript/typescript-openbsd-arm64': 7.1.2
+      '@typescript/typescript-openbsd-x64': 7.1.2
+      '@typescript/typescript-sunos-x64': 7.1.2
+      '@typescript/typescript-win32-arm64': 7.1.2
+      '@typescript/typescript-win32-x64': 7.1.2
 
   ua-parser-js@1.0.42: {}
 
